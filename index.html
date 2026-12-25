@@ -282,9 +282,10 @@
           <div class="eyebrow">Godot games &middot; AI tools &middot; open for small projects</div>
           <h1>I build games and <em>AI</em> tools.</h1>
           <p class="lede">
-            I'm Krish. I make 2D and 3D games in Godot, and websites where AI does real work &mdash;
-            chatting, reading a file you hand it, and answering from sources instead of guessing.
-            Small, well-scoped jobs are my favourite kind: you get something working, not a plan.
+            I'm Krish. I build games in Godot and AI tools that do real work. The two I'm proudest of:
+            a Godot editor addon that reads your project, runs the scene and fixes the errors it finds,
+            and a generator that builds a whole open world from code and tests it headless.
+            Everything here is live &mdash; play it, or read the code.
           </p>
           <div class="links">
             <a class="btn btn--primary" href="#games" data-tab="games">See the games</a>
@@ -334,11 +335,42 @@
     </section>
 
     <section>
-      <div class="section-head"><span class="num">02</span><h2>Code</h2><span class="section-note">GitHub</span></div>
-      <div class="links">
-        <a class="btn" href="https://github.com/krishships/godot-open-world-generator" target="_blank" rel="noopener">godot-open-world-generator</a>
-        <a class="btn" href="https://github.com/krishships/ekalavya" target="_blank" rel="noopener">ekalavya</a>
-        <a class="btn" href="https://github.com/krishships/folder-ai-agent" target="_blank" rel="noopener">folder-ai-agent</a>
+      <div class="section-head"><span class="num">02</span><h2>Projects</h2><span class="section-note">Code on GitHub</span></div>
+      <div class="grid">
+        <a class="tile" href="https://github.com/krishships/godot-open-world-generator" target="_blank" rel="noopener">
+          <div class="shot"><img src="assets/world-map.png" alt="Top-down render of a generated world" loading="lazy"><span class="badge">Godot 4.5</span></div>
+          <div class="body">
+            <h3>godot-open-world-generator</h3>
+            <p>A Breath of the Wild&ndash;style open world built from code: noise terrain, valley hubs, A* roads, Poisson-scattered props, four enemy archetypes with telegraphs and an attack-token pool. Three headless test suites check the rules.</p>
+            <span class="go">Read the code &rarr;</span>
+          </div>
+        </a>
+        <a class="tile" href="https://github.com/krishships/godot-ai-chat-agent" target="_blank" rel="noopener">
+          <div class="shot"><img src="assets/agent-dock.png" alt="The AI Chat Agent dock inside the Godot editor" loading="lazy"><span class="badge">Sarvam &middot; MIT</span></div>
+          <div class="body">
+            <h3>godot-ai-chat-agent</h3>
+            <p>A Sarvam-powered agent docked in the Godot editor. It reads your scripts, edits scenes, runs the scene, reads the errors Godot prints and fixes them &mdash; 19 tools, undo files, and an MCP bridge so Indus Cowork can drive the editor.</p>
+            <span class="go">Read the code &rarr;</span>
+          </div>
+        </a>
+        <a class="tile" href="https://github.com/krishships/ekalavya" target="_blank" rel="noopener">
+          <div class="cover cv1"><span class="init">Ekalavya</span><span class="badge">Godot 4.8</span></div>
+          <div class="body">
+            <h3>ekalavya</h3>
+            <p>A manga-style 2D game about Ekalavya, the Nishada archer. Five panels revealed one click at a time, all art drawn in code, and a headless layout check.</p>
+            <span class="go">Read the code &rarr;</span>
+          </div>
+        </a>
+        <a class="tile" href="https://github.com/krishships/folder-ai-agent" target="_blank" rel="noopener">
+          <div class="cover cv2"><span class="init">Folder AI Agent</span><span class="badge">Live</span></div>
+          <div class="body">
+            <h3>folder-ai-agent</h3>
+            <p>A chat assistant that writes Godot and web code, explains your errors, and works on a file you hand it. Runs on the Pollinations API and is rebuilt by a GitHub Actions workflow.</p>
+            <span class="go">Read the code &rarr;</span>
+          </div>
+        </a>
+      </div>
+      <div class="links" style="margin-top:18px">
         <a class="btn btn--primary" href="https://github.com/krishships" target="_blank" rel="noopener">All repos on GitHub</a>
       </div>
     </section>
@@ -394,17 +426,6 @@
       </div>
     </section>
 
-    <section>
-      <div class="section-head"><span class="num">02</span><h2>What I can build for you</h2></div>
-      <div class="grid">
-        <div class="svc"><span class="kicker">Prototypes</span><h3>Playable builds, fast</h3>
-          <p>A working prototype you can actually play, so you can feel whether the idea is fun before spending on art.</p></div>
-        <div class="svc"><span class="kicker">Systems</span><h3>Gameplay and AI behaviour</h3>
-          <p>Player movement, enemy and NPC decision-making, state machines, saving, and UI that works on a phone.</p></div>
-        <div class="svc"><span class="kicker">Ship</span><h3>Export and fixes</h3>
-          <p>Getting a Godot project exported for web or Android, and fixing the errors that stop it from running.</p></div>
-      </div>
-    </section>
   </div>
 
   <!-- ================= AI TOOLS ================= -->
@@ -451,17 +472,6 @@
       </div>
     </section>
 
-    <section>
-      <div class="section-head"><span class="num">02</span><h2>What I can build for you</h2></div>
-      <div class="grid">
-        <div class="svc"><span class="kicker">Web + AI</span><h3>Sites wired to AI models</h3>
-          <p>Front ends connected to one or several AI APIs &mdash; chat tools, content helpers, multi-agent setups where models hand work to each other.</p></div>
-        <div class="svc"><span class="kicker">No-API</span><h3>Tools that need no model</h3>
-          <p>Search-and-answer pages built on open sources, so there is no API bill and nothing that can go down.</p></div>
-        <div class="svc"><span class="kicker">Fast builds</span><h3>Small jobs, shipped quickly</h3>
-          <p>Landing pages, fixes on a site that was built with AI tools and stopped behaving, and finishing work someone else started.</p></div>
-      </div>
-    </section>
   </div>
 
   <!-- ================= CONTACT ================= -->
